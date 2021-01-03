@@ -1,0 +1,1 @@
+[https://github.com/andrewluooo/redis-3.0-annotated-cmake-in-clion/blob/main/README.md](使用CLion学习和调试redis源码)
