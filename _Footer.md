@@ -1,1 +1,0 @@
-## [https://github.com/andrewluooo/redis-3.0-annotated-cmake-in-clion/blob/main/README.md](Using clion to debug redis source code to better understand how Redis works.)
