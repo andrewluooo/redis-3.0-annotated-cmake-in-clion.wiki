@@ -1,1 +1,1 @@
-## [https://github.com/andrewluooo/redis-3.0-annotated-cmake-in-clion/blob/main/README.md](使用CLion学习和调试redis源码)
+## [https://github.com/andrewluooo/redis-3.0-annotated-cmake-in-clion/blob/main/README.md](Using clion to debug redis source code to better understand how Redis works.)
